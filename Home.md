@@ -4,7 +4,7 @@
 ## авторы
 [Иванов](https://github.com/bud-ea/ProgramEngineering/wiki/Ivanov)
 
-Петров
+[Петров](https://github.com/bud-ea/ProgramEngineering/wiki/Petrov)
 
 Сидоров
 
