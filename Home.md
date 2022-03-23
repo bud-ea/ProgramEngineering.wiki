@@ -26,3 +26,7 @@
 Структура репозитория
 
 Струтура сервера
+
+### Неделя 3
+
+[UseCase Диаграмма](https://app.diagrams.net/?src=about#Hbud-ea%2FProgramEngineering%2Fdevelop%2FUseCase_331.drawio)
